@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Rewind : jeu de snake rétro avec rembobinage</title>
+<meta name="description" content="Snake Rewind : le snake classique avec un twist. Rembobinez après un crash, défis quotidiens et défiez vos amis. Hors ligne.">
+<link rel="canonical" href="https://jaafaro.github.io/snake-rewind/">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e3; --bg:#f6f6f4; --card:#fff; --accent:#3bb44a; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a8a8a8; --line:#2a2a2a; --bg:#0e0e0e; --card:#171717; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  header img { width:44px; height:44px; border-radius:12px; }
+  header b { font-size:20px; }
+  header .home { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav { margin-left:auto; display:flex; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; padding:6px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:24px 0 40px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shots { display:flex; gap:12px; justify-content:center; }
+  .shots img { width:31%; max-width:170px; border-radius:18px; border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .bar { width:28px; height:4px; border-radius:2px; background:var(--accent); margin-bottom:12px; }
+  section.lang { border-top:1px solid var(--line); padding:32px 0; }
+  section.lang h2 { margin:0 0 8px; font-size:24px; }
+  section.lang p { color:var(--muted); margin:0 0 10px; }
+  [dir=rtl] { text-align:right; }
+  .apps { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; padding:8px 0 48px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; color:inherit; text-decoration:none; }
+  .app:hover { border-color:var(--ink); }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .app h3 { margin:2px 0 4px; font-size:18px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:8px; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--ink); }
+  @media (max-width:720px) { .hero, .apps { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } nav a { padding:6px 10px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <b>Snake Rewind</b>
+    <nav><a href="#fr">FR</a><a href="#en">EN</a><a href="#ar">ع</a><a href="/">Toutes les applis</a></nav>
+  </header>
+
+  <div class="hero" id="fr">
+    <div>
+      <h1>Le snake classique, avec un twist : le rembobinage.</h1>
+      <p class="lead">Crash une seconde avant ton record ? Rembobine le temps et retente ta chance. Puis envoie ton score à tes amis : ils jouent exactement la même partie.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.rewindarcade.snakerewind">Télécharger sur Google Play</a>
+      <p class="note">Android · Gratuit · Fonctionne hors ligne</p>
+    </div>
+    <div class="shots">
+      <img src="shot-1.png" alt="Accueil de Snake Rewind">
+      <img src="shot-2.png" alt="Partie en mode Arcade">
+      <img src="shot-3.png" alt="Style rétro">
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="bar"></div><h3>Rembobinage</h3><p>Un rembobinage gratuit à chaque partie en mode Arcade.</p></div>
+    <div class="card"><div class="bar"></div><h3>Défie tes amis</h3><p>Une carte de score à partager : même partie, mêmes règles. Feront-ils mieux ?</p></div>
+    <div class="card"><div class="bar"></div><h3>Défis quotidiens</h3><p>Un nouveau défi chaque jour, les mêmes règles pour tout le monde.</p></div>
+    <div class="card"><div class="bar"></div><h3>4 modes</h3><p>Classique, Arcade avec 6 arènes et bonus, Contre-la-montre, Défis.</p></div>
+    <div class="card"><div class="bar"></div><h3>Deux styles</h3><p>Rétro écran LCD monochrome, ou Moderne néon avec 14 skins.</p></div>
+    <div class="card"><div class="bar"></div><h3>Juste</h3><p>Tout se gagne en jouant. Pubs optionnelles, jamais pendant une partie.</p></div>
+  </div>
+
+  <section class="lang" id="en" lang="en">
+    <h2>Classic snake with a rewind twist</h2>
+    <p>The snake game you remember, rebuilt with one new idea: rewind after a crash. Classic, Arcade, Time Attack and daily challenges, retro or neon looks, and score cards to challenge your friends on the exact same game. Tiny download, works offline.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.rewindarcade.snakerewind">Get it on Google Play</a>
+  </section>
+
+  <section class="lang" id="ar" lang="ar" dir="rtl">
+    <h2>لعبة الثعبان الكلاسيكية مع ميزة الإرجاع</h2>
+    <p>لعبة الثعبان التي تعرفها، مع فكرة جديدة: أرجِع الزمن بعد الاصطدام. أوضاع كلاسيكية وأركيد وتحدّيات يومية، ومظهر قديم أو نيون، وشارك نتيجتك ليتحدّاك أصدقاؤك في نفس اللعبة. تعمل بدون إنترنت.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.rewindarcade.snakerewind">حمّل التطبيق من Google Play</a>
+  </section>
+
+  <footer>
+    <a href="https://sites.google.com/view/snake-rewind-privacy-policy">Règles de confidentialité / Privacy policy</a> · Contact : jaafaroussama5@gmail.com · <a href="/">Toutes les applications</a>
+  </footer>
+</div>
+</body>
+</html>

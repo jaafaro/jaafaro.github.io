@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWIPE : nettoyeur de photos et de galerie pour Android</title>
+<meta name="description" content="SWIPE libère de l'espace sur votre téléphone : balayez pour trier photos similaires, captures d'écran et grosses vidéos. Rien n'est supprimé sans votre accord.">
+<link rel="canonical" href="https://jaafaro.github.io/swipe/">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e3; --bg:#f6f6f4; --card:#fff; --accent:#2f6fed; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a8a8a8; --line:#2a2a2a; --bg:#0e0e0e; --card:#171717; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  header img { width:44px; height:44px; border-radius:12px; }
+  header b { font-size:20px; }
+  header .home { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav { margin-left:auto; display:flex; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; padding:6px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:24px 0 40px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shots { display:flex; gap:12px; justify-content:center; }
+  .shots img { width:31%; max-width:170px; border-radius:18px; border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .bar { width:28px; height:4px; border-radius:2px; background:var(--accent); margin-bottom:12px; }
+  section.lang { border-top:1px solid var(--line); padding:32px 0; }
+  section.lang h2 { margin:0 0 8px; font-size:24px; }
+  section.lang p { color:var(--muted); margin:0 0 10px; }
+  [dir=rtl] { text-align:right; }
+  .apps { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; padding:8px 0 48px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; color:inherit; text-decoration:none; }
+  .app:hover { border-color:var(--ink); }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .app h3 { margin:2px 0 4px; font-size:18px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:8px; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--ink); }
+  @media (max-width:720px) { .hero, .apps { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } nav a { padding:6px 10px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <b>SWIPE</b>
+    <nav><a href="#fr">FR</a><a href="#en">EN</a><a href="#ar">ع</a><a href="/">Toutes les applis</a></nav>
+  </header>
+
+  <div class="hero" id="fr">
+    <div>
+      <h1>Votre galerie, sous contrôle. Une photo à la fois.</h1>
+      <p class="lead">Balayez à droite pour garder, à gauche pour mettre de côté. SWIPE vous montre où part votre stockage : photos similaires, vieilles captures et grosses vidéos.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=app.swipe.gallery">Télécharger sur Google Play</a>
+      <p class="note">Android · Gratuit · Bientôt disponible sur Google Play</p>
+    </div>
+    <div class="shots">
+      <img src="shot-1.png" alt="Session de tri SWIPE">
+      <img src="shot-2.png" alt="Photos similaires">
+      <img src="shot-3.png" alt="Espace libéré">
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="bar"></div><h3>Nettoyage en 30 s</h3><p>Une courte session d'environ 25 photos, choisies parmi les plus encombrantes.</p></div>
+    <div class="card"><div class="bar"></div><h3>Photos similaires</h3><p>Rafales et doublons regroupés. Gardez la meilleure, SWIPE suggère la plus nette.</p></div>
+    <div class="card"><div class="bar"></div><h3>Captures d'écran</h3><p>Triez vos anciennes captures mois par mois.</p></div>
+    <div class="card"><div class="bar"></div><h3>Grosses vidéos</h3><p>Trouvez les vidéos qui prennent le plus de place.</p></div>
+    <div class="card"><div class="bar"></div><h3>Rien sans votre accord</h3><p>Chaque suppression passe par la confirmation d'Android et la corbeille.</p></div>
+    <div class="card"><div class="bar"></div><h3>Privé</h3><p>Aucun compte, aucun serveur. Tout reste sur votre téléphone.</p></div>
+  </div>
+
+  <section class="lang" id="en" lang="en">
+    <h2>Photo and gallery cleaner</h2>
+    <p>Free up phone storage one card at a time. Swipe right to keep, left to set aside, then review before anything is removed. SWIPE finds similar photos, old screenshots and large videos, with no account and no server.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=app.swipe.gallery">Get it on Google Play</a>
+  </section>
+
+  <section class="lang" id="ar" lang="ar" dir="rtl">
+    <h2>منظّف الصور والمعرض</h2>
+    <p>حرّر مساحة هاتفك صورة بصورة. اسحب يميناً للاحتفاظ ويساراً للتجنيب، ثم راجع قبل أي حذف. يجد SWIPE الصور المتشابهة ولقطات الشاشة القديمة والفيديوهات الكبيرة، بدون حساب وبدون خادم.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=app.swipe.gallery">حمّل التطبيق من Google Play</a>
+  </section>
+
+  <footer>
+    <a href="https://sites.google.com/view/swipe-privacy">Règles de confidentialité / Privacy policy</a> · Contact : jaafaroussama5@gmail.com · <a href="/">Toutes les applications</a>
+  </footer>
+</div>
+</body>
+</html>

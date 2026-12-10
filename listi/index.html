@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LISTI : transformez vos messages WhatsApp en checklists</title>
+<meta name="description" content="LISTI transforme vos messages WhatsApp et n'importe quel texte en checklists claires. Français, arabe, darija et anglais. Hors ligne et privé.">
+<link rel="canonical" href="https://jaafaro.github.io/listi/">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e3; --bg:#f6f6f4; --card:#fff; --accent:#2e7d4f; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a8a8a8; --line:#2a2a2a; --bg:#0e0e0e; --card:#171717; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  header img { width:44px; height:44px; border-radius:12px; }
+  header b { font-size:20px; }
+  header .home { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav { margin-left:auto; display:flex; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; padding:6px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:24px 0 40px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shots { display:flex; gap:12px; justify-content:center; }
+  .shots img { width:31%; max-width:170px; border-radius:18px; border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .bar { width:28px; height:4px; border-radius:2px; background:var(--accent); margin-bottom:12px; }
+  section.lang { border-top:1px solid var(--line); padding:32px 0; }
+  section.lang h2 { margin:0 0 8px; font-size:24px; }
+  section.lang p { color:var(--muted); margin:0 0 10px; }
+  [dir=rtl] { text-align:right; }
+  .apps { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; padding:8px 0 48px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; color:inherit; text-decoration:none; }
+  .app:hover { border-color:var(--ink); }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .app h3 { margin:2px 0 4px; font-size:18px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:8px; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--ink); }
+  @media (max-width:720px) { .hero, .apps { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } nav a { padding:6px 10px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <b>LISTI</b>
+    <nav><a href="#fr">FR</a><a href="#en">EN</a><a href="#ar">ع</a><a href="/">Toutes les applis</a></nav>
+  </header>
+
+  <div class="hero" id="fr">
+    <div>
+      <h1>Du message WhatsApp à la checklist, en quelques secondes.</h1>
+      <p class="lead">Partagez un message vers LISTI : il trouve les éléments, garde les quantités et crée une vraie liste à cocher. Fonctionne en français, arabe, darija et anglais.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.listi.app">Télécharger sur Google Play</a>
+      <p class="note">Android · Gratuit, avec des publicités discrètes</p>
+    </div>
+    <div class="shots">
+      <img src="shot-1.png" alt="Accueil de LISTI">
+      <img src="shot-2.png" alt="Vérification de la liste">
+      <img src="shot-3.png" alt="Checklist dans LISTI">
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="bar"></div><h3>Partager depuis WhatsApp</h3><p>Appui long sur un message, Partager, LISTI : la liste est prête.</p></div>
+    <div class="card"><div class="bar"></div><h3>Comprend vos messages</h3><p>Puces, listes numérotées ou phrases (« lait, pain et œufs »). Ignore les salutations.</p></div>
+    <div class="card"><div class="bar"></div><h3>Darija et arabizi</h3><p>Lit le darija en lettres arabes ou latines, et garde vos mots et quantités.</p></div>
+    <div class="card"><div class="bar"></div><h3>Checklist simple</h3><p>Cochez, réordonnez, recherchez, archivez et dupliquez vos listes.</p></div>
+    <div class="card"><div class="bar"></div><h3>Partage facile</h3><p>Envoyez la liste en texte ou en image propre, format portrait ou story.</p></div>
+    <div class="card"><div class="bar"></div><h3>Privé</h3><p>Tout est analysé sur le téléphone. Aucun compte, aucun cloud.</p></div>
+  </div>
+
+  <section class="lang" id="en" lang="en">
+    <h2>Turn WhatsApp messages into checklists</h2>
+    <p>Share any message to LISTI and it finds the items for you: bullets, numbered lists, or lists written in a sentence. It understands English, French, Arabic and Moroccan Darija, keeps your quantities, and works fully offline with no account.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.listi.app">Get it on Google Play</a>
+  </section>
+
+  <section class="lang" id="ar" lang="ar" dir="rtl">
+    <h2>حوّل رسائل واتساب إلى قوائم مهام</h2>
+    <p>شارك أي رسالة مع LISTI وسيستخرج العناصر تلقائياً: نقاط، قوائم مرقّمة، أو جملة عادية. يفهم العربية والدارجة والفرنسية والإنجليزية، ويحافظ على الكميات، ويعمل بدون إنترنت وبدون حساب.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.listi.app">حمّل التطبيق من Google Play</a>
+  </section>
+
+  <footer>
+    <a href="https://sites.google.com/view/listi-app-privacy">Règles de confidentialité / Privacy policy</a> · Contact : jaafaroussama5@gmail.com · <a href="/">Toutes les applications</a>
+  </footer>
+</div>
+</body>
+</html>

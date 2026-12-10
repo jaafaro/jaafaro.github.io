@@ -2,11 +2,65 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Waraqa</title>
-<meta http-equiv="refresh" content="0; url=/waraqa/">
-<link rel="canonical" href="https://jaafaro.github.io/waraqa/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jaafarcom · Applications Android</title>
+<meta name="description" content="Applications Android de jaafarcom : Waraqa Scan, LISTI, Snake Rewind et SWIPE. Gratuites, hors ligne et respectueuses de la vie privée.">
+<link rel="canonical" href="https://jaafaro.github.io/">
+<link rel="icon" href="waraqa/icon.png">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e3; --bg:#f6f6f4; --card:#fff; --accent:#e5533d; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a8a8a8; --line:#2a2a2a; --bg:#0e0e0e; --card:#171717; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  header img { width:44px; height:44px; border-radius:12px; }
+  header b { font-size:20px; }
+  header .home { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav { margin-left:auto; display:flex; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; padding:6px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:24px 0 40px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shots { display:flex; gap:12px; justify-content:center; }
+  .shots img { width:31%; max-width:170px; border-radius:18px; border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .bar { width:28px; height:4px; border-radius:2px; background:var(--accent); margin-bottom:12px; }
+  section.lang { border-top:1px solid var(--line); padding:32px 0; }
+  section.lang h2 { margin:0 0 8px; font-size:24px; }
+  section.lang p { color:var(--muted); margin:0 0 10px; }
+  [dir=rtl] { text-align:right; }
+  .apps { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; padding:8px 0 48px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; color:inherit; text-decoration:none; }
+  .app:hover { border-color:var(--ink); }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .app h3 { margin:2px 0 4px; font-size:18px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:8px; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--ink); }
+  @media (max-width:720px) { .hero, .apps { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } nav a { padding:6px 10px; } }
+</style>
 </head>
 <body>
-<p><a href="/waraqa/">Waraqa Scan</a></p>
+<div class="wrap">
+  <header><b>jaafarcom</b></header>
+  <div style="padding:24px 0 24px">
+    <h1>Des applis Android simples, hors ligne et privées.</h1>
+    <p class="lead">Sans compte, sans abonnement. Vos données restent sur votre téléphone.</p>
+  </div>
+  <div class="apps">
+    <a class="app" href="/waraqa/"><img src="waraqa/icon.png" alt=""><div><h3>Waraqa Scan</h3><p>Scanner PDF gratuit, OCR français, arabe et anglais. Hors ligne et privé.</p><span class="tag">Google Play</span></div></a>
+    <a class="app" href="/listi/"><img src="listi/icon.png" alt=""><div><h3>LISTI</h3><p>Transformez vos messages WhatsApp en checklists claires.</p><span class="tag">Google Play</span></div></a>
+    <a class="app" href="/snake-rewind/"><img src="snake-rewind/icon.png" alt=""><div><h3>Snake Rewind</h3><p>Le snake rétro, avec rembobinage et défis entre amis.</p><span class="tag">Google Play</span></div></a>
+    <a class="app" href="/swipe/"><img src="swipe/icon.png" alt=""><div><h3>SWIPE</h3><p>Nettoyez votre galerie et libérez de l'espace, une photo à la fois.</p><span class="tag">Bientôt disponible</span></div></a>
+  </div>
+  <footer>Contact : jaafaroussama5@gmail.com</footer>
+</div>
 </body>
 </html>
