@@ -1,0 +1,9 @@
+/* Synaplo look, loaded after each page's own styles. Each page keeps its app accent colour. */
+@font-face { font-family:'Space Grotesk'; font-weight:700; font-display:swap; src:url(spacegrotesk700.ttf) format('truetype'); }
+html:root { --ink:#f3f6ff; --muted:#a9b0d0; --line:#262d55; --bg:#0b0f2a; --card:#141a3c; color-scheme:dark; }
+html body { color:var(--ink); background:radial-gradient(900px 500px at 15% -10%, rgba(124,92,255,.28), transparent 70%), radial-gradient(700px 420px at 100% 0, rgba(34,211,238,.14), transparent 70%) no-repeat, #0b0f2a; }
+h1, h2, h3, header b { font-family:'Space Grotesk',system-ui,sans-serif; }
+.sy-brand { display:inline-flex; align-items:center; gap:8px; margin-top:16px; color:#f3f6ff; text-decoration:none; font:700 18px 'Space Grotesk',system-ui,sans-serif; direction:ltr; }
+.sy-brand img { width:28px; height:28px; border-radius:8px; }
+html body > h2 { color:#b4a0ff; }
+html body > p a, html body > ul a { color:#22d3ee; }
