@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parktide : retrouvez votre voiture garée</title>
+<meta name="description" content="Parktide : enregistrez où vous êtes garé, soyez prévenu à temps et revenez à votre voiture. Sans compte.">
+<link rel="canonical" href="https://jaafaro.github.io/parktide/">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink:#111; --muted:#5b5b5b; --line:#e6e6e3; --bg:#f6f6f4; --card:#fff; --accent:#0a7c86; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f2; --muted:#a8a8a8; --line:#2a2a2a; --bg:#0e0e0e; --card:#171717; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
+  header img { width:44px; height:44px; border-radius:12px; }
+  header b { font-size:20px; }
+  header .home { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav { margin-left:auto; display:flex; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; padding:6px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:24px 0 40px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.1; margin:0 0 14px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; padding:14px 22px; border-radius:14px; font-weight:600; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .shots { display:flex; gap:12px; justify-content:center; }
+  .shots img { width:31%; max-width:170px; border-radius:18px; border:1px solid var(--line); background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .bar { width:28px; height:4px; border-radius:2px; background:var(--accent); margin-bottom:12px; }
+  section.lang { border-top:1px solid var(--line); padding:32px 0; }
+  section.lang h2 { margin:0 0 8px; font-size:24px; }
+  section.lang p { color:var(--muted); margin:0 0 10px; }
+  [dir=rtl] { text-align:right; }
+  .apps { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; padding:8px 0 48px; }
+  .app { display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; color:inherit; text-decoration:none; }
+  .app:hover { border-color:var(--ink); }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .app h3 { margin:2px 0 4px; font-size:18px; }
+  .app p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; margin-top:8px; font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--ink); }
+  @media (max-width:720px) { .hero, .apps { grid-template-columns:1fr; } .grid { grid-template-columns:1fr; } nav a { padding:6px 10px; } }
+</style>
+<link rel="stylesheet" href="/synaplo/theme.css"></head>
+<body>
+<div class="wrap"><a class="sy-brand" href="/"><img src="/synaplo/logo.png" alt="">synaplo</a>
+  <header>
+    <img src="icon.png" alt="">
+    <b>Parktide</b>
+    <nav><a href="#fr">FR</a><a href="#en">EN</a><a href="#ar">ع</a><a href="/">Toutes les applis</a></nav>
+  </header>
+
+  <div class="hero" id="fr">
+    <div>
+      <h1>Garé, mais où ? Retrouvez votre voiture.</h1>
+      <p class="lead">Une touche enregistre la place. La distance et une flèche vous y ramènent.</p>
+      <p class="note">Android · Gratuit · Bientôt sur Google Play</p>
+    </div>
+    <div class="shots">
+      <img src="shot-1.png" alt="Enregistrer la place en une touche">
+      <img src="shot-2.png" alt="Rappel avant la fin du stationnement">
+      <img src="shot-3.png" alt="Revenir à la voiture">
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="bar"></div><h3>Une touche</h3><p>La place est enregistrée, avec photo, note vocale ou niveau.</p></div>
+    <div class="card"><div class="bar"></div><h3>Prévenu à temps</h3><p>Compte à rebours et coup de klaxon avant la fin.</p></div>
+    <div class="card"><div class="bar"></div><h3>Retour facile</h3><p>Distance, flèche et itinéraire dans votre appli de cartes.</p></div>
+    <div class="card"><div class="bar"></div><h3>Coûts</h3><p>Ce que le stationnement vous coûte par mois, exportable.</p></div>
+    <div class="card"><div class="bar"></div><h3>Sept langues</h3><p>Français, anglais, arabe, espagnol, portugais, hindi et indonésien.</p></div>
+    <div class="card"><div class="bar"></div><h3>Sans compte</h3><p>Vos places, photos et notes restent sur votre téléphone.</p></div>
+  </div>
+
+  <section class="lang" id="en" lang="en">
+    <h2>Save where you parked. Walk straight back.</h2>
+    <p>One tap saves your spot. Get a reminder before paid time runs out, and see what parking costs you. No account.</p>
+    <p>Coming soon to Google Play.</p>
+  </section>
+
+  <section class="lang" id="ar" lang="ar" dir="rtl">
+    <h2>احفظ مكان سيارتك وعُد إليها مباشرة.</h2>
+    <p>لمسة واحدة تحفظ المكان. تنبيه قبل انتهاء وقت الركن، ومتابعة لتكاليفه. بدون حساب.</p>
+    <p>قريباً على Google Play.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">Règles de confidentialité / Privacy policy</a> · Contact : jaafaroussama5@gmail.com · <a href="/">Toutes les applications</a>
+  </footer>
+</div>
+</body>
+</html>
